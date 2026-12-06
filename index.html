@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nome Cognome — Portfolio</title>
+<style>
+  :root{--bg:#0f1115;--card:#171a21;--line:#262a33;--text:#e8e9ec;--muted:#9aa0ab;--accent:#7cc4ff}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+  a{color:var(--accent);text-decoration:none}
+  .wrap{max-width:960px;margin:0 auto;padding:0 24px}
+  nav{position:sticky;top:0;background:rgba(15,17,21,.85);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:10}
+  nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+  nav b{letter-spacing:.5px}
+  nav ul{display:flex;gap:22px;list-style:none;font-size:.95rem}
+  nav ul a{color:var(--muted)} nav ul a:hover{color:var(--text)}
+  header{padding:96px 0 72px}
+  .tag{display:inline-block;font-size:.8rem;color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:3px 12px;margin-bottom:20px}
+  h1{font-size:clamp(2.2rem,6vw,3.6rem);line-height:1.1;margin-bottom:16px}
+  header p{color:var(--muted);max-width:560px;font-size:1.1rem}
+  .btns{margin-top:28px;display:flex;gap:12px;flex-wrap:wrap}
+  .btn{padding:10px 20px;border-radius:8px;font-weight:600;font-size:.95rem}
+  .btn.primary{background:var(--accent);color:#0f1115}
+  .btn.ghost{border:1px solid var(--line);color:var(--text)}
+  section{padding:64px 0;border-top:1px solid var(--line)}
+  h2{font-size:1.5rem;margin-bottom:28px}
+  h2 span{color:var(--accent);font-family:ui-monospace,monospace;font-size:1rem;margin-right:8px}
+  .about{display:grid;grid-template-columns:160px 1fr;gap:32px;align-items:start}
+  .avatar{width:160px;height:160px;border-radius:16px;background:var(--card);border:1px dashed var(--line);display:grid;place-items:center;color:var(--muted);font-size:.85rem}
+  .about p{color:var(--muted);margin-bottom:12px}
+  .skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+  .skills span{background:var(--card);border:1px solid var(--line);padding:4px 12px;border-radius:6px;font-size:.85rem}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:20px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:transform .2s,border-color .2s}
+  .card:hover{transform:translateY(-4px);border-color:var(--accent)}
+  .thumb{height:150px;background:linear-gradient(135deg,#1e2a3a,#2a1e3a);display:grid;place-items:center;color:var(--muted);font-size:.85rem}
+  .card .body{padding:18px}
+  .card h3{font-size:1.05rem;margin-bottom:6px}
+  .card p{color:var(--muted);font-size:.9rem;margin-bottom:12px}
+  .card small{color:var(--accent);font-family:ui-monospace,monospace;font-size:.78rem}
+  .timeline{list-style:none;border-left:2px solid var(--line);padding-left:24px}
+  .timeline li{position:relative;margin-bottom:28px}
+  .timeline li::before{content:"";position:absolute;left:-31px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--accent)}
+  .timeline .when{color:var(--accent);font-size:.85rem;font-family:ui-monospace,monospace}
+  .timeline p{color:var(--muted);font-size:.92rem}
+  .contact{text-align:center}
+  .contact p{color:var(--muted);margin-bottom:24px}
+  footer{padding:32px 0;text-align:center;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+  @media(max-width:640px){nav ul{display:none}.about{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <b>N.C.</b>
+  <ul>
+    <li><a href="#chi-sono">Chi sono</a></li>
+    <li><a href="#progetti">Progetti</a></li>
+    <li><a href="#percorso">Percorso</a></li>
+    <li><a href="#contatti">Contatti</a></li>
+  </ul>
+</div></nav>
+
+<header><div class="wrap">
+  <span class="tag">Disponibile per nuove opportunità</span>
+  <h1>Ciao, sono<br>Nome Cognome.</h1>
+  <p>[Laureato/a in ______ presso l'Università di ______]. Mi occupo di [ambito / specializzazione] e cerco [tipo di ruolo].</p>
+  <div class="btns">
+    <a class="btn primary" href="#progetti">Vedi i progetti</a>
+    <a class="btn ghost" href="#">Scarica il CV (PDF)</a>
+  </div>
+</div></header>
+
+<section id="chi-sono"><div class="wrap">
+  <h2><span>01.</span>Chi sono</h2>
+  <div class="about">
+    <div class="avatar">[foto]</div>
+    <div>
+      <p>[Due o tre righe su di te: cosa ti appassiona, cosa sai fare meglio, cosa stai cercando.]</p>
+      <p>[Una riga su interessi o esperienze che ti distinguono.]</p>
+      <div class="skills">
+        <span>[Competenza 1]</span><span>[Competenza 2]</span><span>[Software 1]</span>
+        <span>[Software 2]</span><span>[Lingua — livello]</span><span>[Competenza 3]</span>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section id="progetti"><div class="wrap">
+  <h2><span>02.</span>Progetti</h2>
+  <div class="grid">
+    <a class="card" href="#"><div class="thumb">[immagine progetto]</div><div class="body">
+      <h3>[Titolo progetto 1]</h3><p>[Tesi di laurea — breve descrizione del problema e del risultato.]</p><small>[strumento] · [strumento] · [anno]</small>
+    </div></a>
+    <a class="card" href="#"><div class="thumb">[immagine progetto]</div><div class="body">
+      <h3>[Titolo progetto 2]</h3><p>[Progetto d'esame o personale — cosa hai fatto tu.]</p><small>[strumento] · [strumento] · [anno]</small>
+    </div></a>
+    <a class="card" href="#"><div class="thumb">[immagine progetto]</div><div class="body">
+      <h3>[Titolo progetto 3]</h3><p>[Tirocinio o lavoro per un cliente — risultato misurabile.]</p><small>[strumento] · [strumento] · [anno]</small>
+    </div></a>
+  </div>
+</div></section>
+
+<section id="percorso"><div class="wrap">
+  <h2><span>03.</span>Percorso</h2>
+  <ul class="timeline">
+    <li><div class="when">[2026 — 2027]</div><h3>[Ruolo / Tirocinio] · [Azienda]</h3><p>[Cosa hai fatto, in una riga.]</p></li>
+    <li><div class="when">[2024 — 2026]</div><h3>[Laurea Magistrale in ______]</h3><p>[Università] · [voto] · Tesi: [titolo]</p></li>
+    <li><div class="when">[2021 — 2024]</div><h3>[Laurea Triennale in ______]</h3><p>[Università] · [voto]</p></li>
+  </ul>
+</div></section>
+
+<section id="contatti" class="contact"><div class="wrap">
+  <h2><span>04.</span>Contatti</h2>
+  <p>Hai un progetto o una posizione aperta? Scrivimi.</p>
+  <a class="btn primary" href="mailto:nome.cognome@email.com">nome.cognome@email.com</a>
+  <div class="btns" style="justify-content:center">
+    <a class="btn ghost" href="#">LinkedIn</a>
+    <a class="btn ghost" href="#">GitHub</a>
+    <a class="btn ghost" href="#">Instagram</a>
+  </div>
+</div></section>
+
+<footer>© 2027 Nome Cognome · Ospitato su GitHub Pages</footer>
+
+</body>
+</html>
